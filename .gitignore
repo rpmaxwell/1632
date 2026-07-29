@@ -1,0 +1,11 @@
+.env
+.venv
+data/
+*.epub
+.ipynb_checkpoints/
+.DS_Store
+.claude/
+
+# copyrighted source novels/papers, extracted chapter text, and the vector
+# index built from them - stays local / DO Spaces only, never public
+corpus/
